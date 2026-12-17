@@ -10,7 +10,6 @@
 <p align="center"> my son my baby so moe
 ‎
 ‎
-‎ ‎ ‎‎
 <img width="300" alt="image" src="https://files.catbox.moe/t7lupa.gif" />
 ‎ ‎ ‎ ‎ ‎
 
